@@ -1,0 +1,45 @@
+# Datasets (see data/README.md for how to get them)
+/data/*
+!/data/README.md
+*.tgz
+*.tar.gz
+*.zip
+*.parquet
+*.npy
+*.npz
+
+# Generated outputs (rerun the scripts to make them) and trained models
+/results/
+/runs/
+/models/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.log
+
+# Secrets
+.env
+.env.*
+credentials*
+*.pem
+*.key
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Editors and operating systems
+.DS_Store
+.idea/
+.vscode/
+*.swp
